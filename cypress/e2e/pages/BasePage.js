@@ -9,7 +9,6 @@ class BasePage {
     
         cy.visit(path);
     }
-
 }
 
 export default BasePage;

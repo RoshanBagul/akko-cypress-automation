@@ -31,14 +31,6 @@ class SummaryPage extends BasePage {
         this.email.type(user.email);
         this.countryCodeSearchBox.type(user.postalCode);
     }
-    
-
-    // taxCalculationShouldBeCorrect(){
-    //     function parseAmount(text) {
-    //     return Number(text.replace(/[^0-9.]/g, ''));
-    //   }
-    // }
-
 
     AcceptTermsAndConditions(){
         this.termsCheckbox.check();
