@@ -1,0 +1,7 @@
+### Payment Testing Strategy
+
+Stripe card entry is not automated in Cypress due to secure cross-origin iframes.
+UI tests mock the checkout API to validate the purchase flow.
+
+Stripe payment logic is tested separately at the backend using Jest and Stripe test
+PaymentMethods (pm_card_visa), ensuring PCI compliance and test stability.

@@ -1,0 +1,16 @@
+{
+  "name": "checkout-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test:backend": "jest backend-tests",
+    "test:ui": "cypress run"
+  },
+  "devDependencies": {
+    "cypress-xpath": "^2.0.1",
+    "dotenv": "^16.4.5",
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "stripe": "^14.0.0"
+  }
+}
